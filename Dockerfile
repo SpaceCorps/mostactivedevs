@@ -1,5 +1,5 @@
 # mostactivedevs.com: the collector and judge (Rust), the site generator (Vite+) and Caddy.
-FROM rust:1.97-slim-trixie AS rust
+FROM rust:1.101.0-slim-trixie AS rust
 WORKDIR /src
 COPY Cargo.toml Cargo.lock ./
 COPY src src
