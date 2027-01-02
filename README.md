@@ -8,9 +8,9 @@
 ranks the most active GitHub users in each country and region by **real commits** and
 **features shipped** over the last year, with no commit cap.
 
-![Ranking page showing real commits, all commits and features shipped for developers in Sweden](docs/screenshot.png)
+![Switching between real commits, features shipped and all commits for Sweden](docs/rankings.gif)
 
-<sub>Screenshot with made-up sample data.</sub>
+<sub>Demo with fictional developer profiles.</sub>
 
 ## Why another GitHub ranking?
 
